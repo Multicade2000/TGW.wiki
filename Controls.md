@@ -3,13 +3,13 @@
 - D-PAD or Analog Stick: Highlight option
 - Circle: Go to previous menu
 
-# In game
+# In game (During your turn)
 - Cross or Start: Select option
 - D-PAD or Analog Stick: Highlight option
 - Circle: Go to previous menu
 - SELECT: Pause or quit the game with an optional Save Game menu
 
-# When your turn ends
+# In game (While your turn ended)
 - Cross: Dodge
 - Circle: Parry attacks (Only applies to Basic Attacks, Fire Storm, Heroism and Ender Slay)
 
