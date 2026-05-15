@@ -1,2 +1,2 @@
 Technically, this game was originally programmed for the Sony PlayStation hardware and it's confirmed that it actually works on the real hardware.
-Even though my real PS1 console is partially broken (I still need to fix it), I can still confirm it should work on real PS1 hardware consoles.
+Even though my real PS1 console is still partially broken (I still need to fix it), I can still confirm it should work on real PS1 hardware consoles.
